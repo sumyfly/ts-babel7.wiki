@@ -1,2 +1,2 @@
 Welcome to the ts-babel7 wiki!
-https://ectest.beep.test15.shub.us/ordering
+https://ectest.beep.test11.shub.us/ordering
